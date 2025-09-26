@@ -1,0 +1,20 @@
+#piano {
+    display: grid;
+    gap: 5px;
+    min-height: 10em;
+    margin: 1em;
+}
+.key {
+    padding: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    background: white;
+    border: 1px solid black;
+    cursor: pointer;
+    transition: transform 0.1s, background 0.1s;
+}
+.key:active,
+.key.active {
+    transform: scale(0.95);
+    background: #f0f0f0;
+}
